@@ -19,7 +19,7 @@ Galaxy Guardian is a 3D arcade-style aerial combat game developed in **Unity**. 
 
 🎮 **Play or Download Galaxy Guardian on itch.io:**
 
-**https://YOUR-ITCH-IO-LINK**
+**[Itch.io](https://tushar2677.itch.io/galaxy-guardian)**
 
 ---
 
